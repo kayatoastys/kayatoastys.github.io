@@ -1,0 +1,15 @@
+@media (max-width: 900px) {
+  .hero-inner { grid-template-columns: 1fr; }
+  .skill-modules { grid-template-columns: 1fr 1fr; }
+  .project-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 640px) {
+  .topbar { flex-direction: column; align-items: flex-start; gap: var(--space-1); }
+  .topnav { flex-wrap: wrap; gap: var(--space-2); }
+  .hero { padding-top: var(--space-4); }
+  .skill-modules { grid-template-columns: 1fr; }
+  .project-grid { grid-template-columns: 1fr; }
+  .contact-row { flex-direction: column; align-items: flex-start; }
+  .contact-row .btn { width: 100%; text-align: center; }
+}

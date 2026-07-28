@@ -1,0 +1,45 @@
+:root {
+  /* Color: deep slate-navy, not pure black — purply-red as the primary
+     accent (nods to red-team/offensive security), warm amber reserved
+     for personality touches */
+  --bg: #0E1420;
+  --bg-alt: #141B29;
+  --bg-raised: #182131;
+  --border: #232C3D;
+
+  --text: #E7EAF0;
+  --text-dim: #98A2B6;
+  --text-faint: #5C6478;
+
+  --accent-primary: #B8215F;
+  --accent-primary-dim: rgba(184, 33, 95, 0.16);
+  --accent-amber: #E8A33D;
+  --accent-amber-dim: rgba(232, 163, 61, 0.14);
+  --accent-green: #5FBF77;
+  --accent-green-dim: rgba(95, 191, 119, 0.14);
+  --accent-danger: #E2574C;
+
+  /* Type */
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-sans: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --fs-hero: clamp(2.5rem, 5vw, 4.25rem);
+  --fs-h2: clamp(1.75rem, 3.2vw, 2.5rem);
+  --fs-h3: 1.15rem;
+  --fs-body: 1rem;
+  --fs-small: 0.85rem;
+
+  /* Spacing / layout */
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2.5rem;
+  --space-5: 4rem;
+  --space-6: 6rem;
+
+  --radius: 8px;
+  --radius-sm: 4px;
+  --max-width: 1120px;
+
+  --shadow-card: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.25);
+}
