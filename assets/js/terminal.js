@@ -15,7 +15,7 @@
     skills: () =>
       'programming, networking, digital security, and system administration — see #skills',
     contact: () =>
-      'you@example.com · github.com/yourusername · see #contact for more',
+      'kaylachuaky@gmail.com · github.com/kayatoastys · see #contact for more',
     'sudo hire-me': () =>
       "happy to talk — scroll to #contact and let's chat.",
     clear: () => { body.innerHTML = ''; return null; },
