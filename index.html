@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Your Name — Security-minded Developer</title>
-<meta name="description" content="Portfolio of Your Name — cybersecurity-focused developer. Backend, systems, and security projects.">
+<title>Kayla Chua — Cybersecurity &amp; Digital Forensics Student</title>
+<meta name="description" content="Portfolio of Kayla Chua — cybersecurity and digital forensics student.">
 
 <!-- Open Graph / social preview -->
-<meta property="og:title" content="Your Name — Security-minded Developer">
-<meta property="og:description" content="Portfolio of Your Name — cybersecurity-focused developer.">
+<meta property="og:title" content="Kayla Chua — Cybersecurity &amp; Digital Forensics Student">
+<meta property="og:description" content="Portfolio of Kayla Chua — cybersecurity and digital forensics student.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="assets/images/og-image.png">
 
@@ -34,7 +34,9 @@
     <a href="#about">about</a>
     <a href="#skills">skills</a>
     <a href="#projects">projects</a>
+    <a href="#experience">experience</a>
     <a href="#contact">contact</a>
+    <a class="resume-link" href="documents/resume.pdf" target="_blank" rel="noopener">resume.pdf</a>
   </nav>
 </header>
 
@@ -45,7 +47,7 @@
     <div class="hero-inner">
       <div class="hero-copy">
         <div class="hero-photo">
-          <img src="assets/images/profile.jpg" alt="Photo of Your Name" onerror="this.style.display='none'">
+          <img src="assets/images/profile.jpg" alt="Photo of Kayla Chua" onerror="this.style.display='none'">
         </div>
         <p class="hero-eyebrow" id="bootline" aria-hidden="true"></p>
         <h1 class="hero-title">Hi, I'm Kayla <span aria-hidden="true">👋</span></h1>
@@ -64,7 +66,7 @@
       <div class="terminal terminal-compact" role="group" aria-label="Interactive terminal — optional, just for fun">
         <div class="terminal-bar">
           <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-          <span class="terminal-title">yourname@portfolio: ~</span>
+          <span class="terminal-title">kaylachua@portfolio: ~</span>
         </div>
         <div class="terminal-body" id="termBody">
           <p class="term-line">Feel free to poke around <span class="ok">✓</span></p>
@@ -130,7 +132,7 @@
       <p class="section-lead">
         Split into what's industry knowledge, what's tools I've actually
         used, and what's more broadly useful. Tags are honest: "familiar"
-        means what I have a good grasp on, "learning" means I'm
+        means I'd defend it in an interview, "learning" means I'm
         actively picking it up right now.
       </p>
 
@@ -143,7 +145,7 @@
             <li><span>Web development</span><span class="pill pill-familiar">familiar</span></li>
             <li><span>Digital forensics</span><span class="pill pill-learning">learning</span></li>
             <li><span>Threat modeling / OWASP basics</span><span class="pill pill-learning">learning</span></li>
-        </ul>
+          </ul>
         </article>
 
         <article class="skill-module">
@@ -180,30 +182,65 @@
       <p class="eyebrow">// projects</p>
       <h2>Selected work</h2>
       <p class="section-lead">
-        Projects I've built and learned a lot from along the way — not perfect, but each one taught me something I'd use again.
+        Projects I've built and learned a lot from along the way — not
+        perfect, but each one taught me something I'd use again.
       </p>
 
       <div class="project-grid">
 
         <article class="project-card">
           <div class="project-head">
+            <span class="project-hash">#a1c9f2</span>
+            <span class="pill pill-ok">production</span>
+          </div>
+          <h3>[Project name]</h3>
+          <p>One line on what it does and who it's for. Focus on the
+             problem it solves, not the tech stack.</p>
+          <div class="tech-tags">
+            <span>Node.js</span><span>Express</span><span>SQLite</span>
+          </div>
+          <div class="project-links">
+            <a href="#">Live demo</a>
+            <a href="#">Source</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-head">
+            <span class="project-hash">#7d40be</span>
             <span class="pill pill-learning">academic</span>
           </div>
           <h3>The Midnight Tavern</h3>
           <p>Guild RPG REST API — players register as adventurers, take
-            quests, earn XP and gold, level up, and collect
-            uniquely-rolled equipment through a gacha system, all
-            through backend endpoints with no frontend game logic.</p>
+             quests, earn XP and gold, level up, and collect
+             uniquely-rolled equipment through a gacha system, all
+             through backend endpoints with no frontend game logic.</p>
           <p>Item stats are rolled at acquisition
-            (<code>baseStat + bonusRoll</code>), with rarity derived
-            from where the roll lands within the item's own range —
-            the same gacha logic is shared between the shop and the
-            quest loot-drop system.</p>
+             (<code>baseStat + bonusRoll</code>), with rarity derived
+             from where the roll lands within the item's own range —
+             the same gacha logic is shared between the shop and the
+             quest loot-drop system.</p>
           <div class="tech-tags">
             <span>Node.js</span><span>Express</span><span>Drizzle ORM</span><span>SQLite</span><span>JWT</span><span>bcrypt</span>
           </div>
           <div class="project-links">
-            <a href="https://github.com/kayatoastys/midnight-tavern" target="_blank" rel="noopener">Source</a>
+            <a href="https://github.com/kayatoastys/midnight-tavern" target="_blank" rel="noopener"><span aria-hidden="true">🔗</span> Source</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-head">
+            <span class="project-hash">#3e9a01</span>
+            <span class="pill pill-neutral">in progress</span>
+          </div>
+          <h3>[Project name]</h3>
+          <p>Something you're currently building — security scanner,
+             CTF write-up, or a hardened version of an earlier project.</p>
+          <div class="tech-tags">
+            <span>Python</span><span>Security</span>
+          </div>
+          <div class="project-links">
+            <a href="#">Repo</a>
           </div>
         </article>
 
@@ -211,8 +248,50 @@
     </div>
   </section>
 
+  <!-- ============ EXPERIENCE ============ -->
+  <section id="experience" class="section section-alt">
+    <div class="section-inner">
+      <p class="eyebrow">// experience</p>
+      <h2>Work experience</h2>
+      <p class="section-lead">
+        Not security work yet, but real experience handling
+        responsibility, pressure, and people.
+      </p>
+
+      <div class="experience-card">
+        <div class="experience-head">
+          <h3>Retail Ambassador (Part-time)</h3>
+          <span class="experience-dates">Jun 2026 – Present</span>
+        </div>
+        <p class="experience-org">Love, Bonito · JEM (Jurong East Mall), Singapore · On-site</p>
+        <ul class="experience-list">
+          <li>Provided friendly and personalised customer service, assisting customers with product selection, sizing, and styling recommendations.</li>
+          <li>Maintained visual merchandising standards by organising displays and ensuring the store remained clean and presentable.</li>
+          <li>Assisted with stock replenishment, inventory organisation, and receiving new deliveries.</li>
+          <li>Collaborated with team members to deliver a seamless shopping experience and achieve daily store goals.</li>
+        </ul>
+      </div>
+
+      <div class="experience-card">
+        <div class="experience-head">
+          <h3>Food Service Counter Attendant</h3>
+          <span class="experience-dates">Nov 2024 – Mar 2026 · 1 yr 5 mos</span>
+        </div>
+        <p class="experience-org">KOI Thé Singapore · Part-time · Singapore · On-site</p>
+        <ul class="experience-list">
+          <li>Assisted customers with order taking and beverage preparation in a fast-paced environment.</li>
+          <li>Provided friendly and efficient customer service while handling cashier duties and cash transactions responsibly.</li>
+          <li>Maintained cleanliness and hygiene standards within the workspace and service area.</li>
+          <li>Restocked ingredients and supplies to ensure smooth daily operations.</li>
+          <li>Worked closely with team members during busy periods to improve efficiency and teamwork.</li>
+          <li>Developed strong communication, multitasking, teamwork, and customer service skills.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
   <!-- ============ CONTACT ============ -->
-  <section id="contact" class="section section-alt contact">
+  <section id="contact" class="section contact">
     <div class="section-inner">
       <p class="eyebrow">// contact</p>
       <h2>Let's talk</h2>

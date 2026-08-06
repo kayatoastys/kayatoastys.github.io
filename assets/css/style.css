@@ -310,6 +310,27 @@ a { color: inherit; }
   color: var(--accent-primary); text-decoration: underline;
 }
 .project-links a:hover { text-decoration: underline; }
+/* ---------- Experience ---------- */
+.experience-card {
+  background: var(--bg-raised);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--space-3);
+}
+.experience-head {
+  display: flex; justify-content: space-between; align-items: baseline;
+  flex-wrap: wrap; gap: var(--space-1);
+  margin-bottom: var(--space-1);
+}
+.experience-head h3 {
+  font-family: var(--font-mono); margin: 0; font-size: 1.05rem;
+}
+.experience-dates {
+  font-family: var(--font-mono); font-size: 0.8rem; color: var(--text-faint);
+}
+.experience-org { color: var(--text-dim); font-size: 0.9rem; margin: 0 0 var(--space-2); }
+.experience-list { margin: 0; padding-left: 1.1rem; color: var(--text-dim); font-size: 0.92rem; }
+.experience-list li { margin-bottom: 0.4rem; }
 
 /* ---------- Contact ---------- */
 .contact-row { display: flex; gap: var(--space-2); flex-wrap: wrap; }
